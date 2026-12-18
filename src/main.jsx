@@ -1,0 +1,11 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { HashRouter } from 'react-router-dom'
+import App from './App.jsx'
+import '@fontsource/teko/500.css'
+import '@fontsource/teko/600.css'
+import '@fontsource/roboto/900.css'
+import '@fontsource/ubuntu/300.css'
+import '@fontsource/ubuntu/500.css'
+import './styles.css'
+createRoot(document.getElementById('root')).render(<StrictMode><HashRouter><App /></HashRouter></StrictMode>)
